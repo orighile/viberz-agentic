@@ -1,0 +1,1 @@
+export default function Navbar() { return <nav className='p-4 shadow bg-white sticky top-0 z-10'>Navbar Placeholder</nav> }
